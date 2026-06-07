@@ -65,7 +65,7 @@ For packages that encompass multiple categories (e.g., Gokarna-Dandeli-Murudeshw
 
 5. **Booking & Contact (The Conversion Zone)**
    - Simple contact form: Name, Email, Message fields + Submit button.
-   - **WhatsApp floating button** linking to `+91 7013134103` for instant chat.
+   - **WhatsApp floating button** linking to `+91 9490672887` for instant chat.
    - No real-time availability or booking engine — inquiry-based only.
 
 ## Open Items (To Confirm Later)
@@ -92,7 +92,7 @@ For packages that encompass multiple categories (e.g., Gokarna-Dandeli-Murudeshw
 - **`PackageDetail`** (within active card or separate page) — Gallery (7 existing images), itinerary, inclusions, price placeholder. **Includes dynamic theme wrapper.**
 - **`WhyChooseUs`** — Animated cards with 5 drafted selling points.
 - **`Testimonials`** — 3–4 placeholder review cards.
-- **`ContactSection`** — Simple form (name, email, message) + WhatsApp CTA (+91 7013134103).
+- **`ContactSection`** — Simple form (name, email, message) + WhatsApp CTA (+91 9490672887).
 - **`WhatsAppFAB`** — Floating action button, always visible.
 - **`Footer`** — Brand name, quick links, WhatsApp link.
 
